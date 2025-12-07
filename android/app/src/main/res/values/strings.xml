@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">raftriva</string>
+    <string name="title_activity_main">raftriva</string>
+    <string name="package_name">com.raftriva.app</string>
+    <string name="custom_url_scheme">com.raftriva.app</string>
+</resources>
